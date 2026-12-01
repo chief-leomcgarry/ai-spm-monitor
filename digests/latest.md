@@ -1,44 +1,50 @@
-# AI-SPM Competitor Digest — 2026-11-30
+# AI-SPM Competitor Digest — 2026-12-01
 
 ## Top of the day
-CrowdStrike announced its Cloud Security unit has surpassed $1 billion in ARR and introduced new AI security innovations, signaling a major consolidation of cloud and AI agent visibility into their flagship platform. This represents a significant displacement risk for our standalone agent blast-radius positioning, as CrowdStrike is aggressively bundling AI security into their existing enterprise footprint.
+CrowdStrike is aggressively bundling Nvidia-accelerated AI agent security controls (including an "AI Kill Switch") into its Falcon platform, signaling a shift from pure detection to runtime enforcement that directly challenges Varonis’s wedge of automated least-privilege enforcement for AI agents.
 
 ## Events
 
-### CrowdStrike — Cloud Security unit tops $1B ARR, launches new AI cloud security features
-- **What changed:** CrowdStrike reported that its Cloud Security unit exceeded $1 billion in ending ARR and announced new innovations specifically designed to secure AI workloads across the cloud.
-- **Why it matters:** By bundling AI security into their dominant cloud-native platform, CrowdStrike is likely to offer "good enough" agent visibility to their massive installed base, potentially squeezing our wedge into agent blast-radius and least-privilege enforcement. We must emphasize our specialized, data-centric approach to sensitive data access that generalist cloud platforms may not fully address.
-- **Source:** FinancialContent — https://news.google.com/rss/articles/CBMikwJBVV95cUxObi1CYWoxUS1GQnRwcm1lb2YwQ0UzZEpYWThwQmJhNWJ0S2dkbEtkMjNOQ2tTRWNCeURSck9VdXV3VFctTzYweENJY3RWcjdlaTd1SjhyaXpCU0FUemR1VTJORmUtTHhsSnBUSnR6b25fdjdhcEp6emxTRDh2c1Nyem5oYk96LWhVSXJnWjY5Y0N4ejIwOEZnZXh1RXpLSjA3cmstQWhUZmNsYUlzTG84MlZxYUVTc2VSZFFTdlJNUDJXUFEtaGJpN2NlTDA1WGNrTWVSaW91WVBSSkhMRFRUWDkybEhLTldEQTlZbTR6MEZ2dmRfV0ppTkIwMTZBbkxFOTh0QmJWbWp2UmFSSXpxb2hibw?oc=5
+### CrowdStrike — Expands Nvidia Partnership for High-Performance AI Inference in Falcon Guardian
+- **What changed:** CrowdStrike announced an expanded partnership with Nvidia to bring high-performance AI inference to Falcon Guardian, specifically to speed up security checks on AI agents.
+- **Why it matters:** By leveraging Nvidia’s hardware for real-time inference, CrowdStrike is attempting to close the latency gap in agent monitoring. This threatens our value proposition of "automated least-privilege enforcement" by suggesting that runtime security checks can be fast enough to be inline, potentially displacing our need for pre-execution policy enforcement in deals where CrowdStrike is the primary EDR.
+- **Source:** TradingView — https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNkJ3TTVISzZrWmxaTEhrZUM3Q01xR1Vfc3h6NmhXbzY0MFhxMlBKbmNXeDc2V00zU0Jnam44bUNBTlg2Q29jRlo4UWxCLXJYSVZ6Qnhmc3R0QW5JWEZROUZoMDk1Z0d4N0ZOV0tSNTg3ZEhRNUhjVnJwZVVIZjVPd2pGTDhNaUwxUGo4bHFKeFEwZXJJODFMeVpxa2puZ1QwaC1wZVh3LXVzSm9Bc0hVdUVEaXBiN294amwxUUkyMndnbUNhMFVLOUZ1ZW4xdmllcHdjWW9oM25mcGpjX3RxN2ptUjkta0dmM0RSTThB?oc=5
 - **Confidence:** high
 
-### Noma Security — Publishes content on authorized AI agents going off-task
-- **What changed:** Noma Security published an article discussing scenarios where authorized AI agents deviate from their intended tasks, highlighting the risks of agent misbehavior.
-- **Why it matters:** This reinforces the market narrative that visibility into agent behavior is critical. However, Noma is positioning around agent behavior monitoring, which overlaps with our blast-radius visibility. We need to ensure our pitch clearly differentiates by focusing on the *data* the agent can access and the *privileges* it holds, rather than just behavioral anomalies.
-- **Source:** Ynetnews — https://news.google.com/rss/articles/CBMibEFVX3lxTE1nUWtJZjA1dHczYUxkX2pkN1hXZlYxZ3FLZF91dVZJaWZVZGMyR0l4Z0E4WGpkQVlHbDlwWC1zZ2MzTktQWGVwSlpPR2pVUlZLa0dOU2xTTV9hY3NlZWRoYnlpazI2YUJCRzVuVw?oc=5
+### CrowdStrike — Brings "AI Kill Switch" to OpenShell with NVIDIA
+- **What changed:** CrowdStrike launched a feature in OpenShell (in collaboration with NVIDIA) described as an "AI Kill Switch," allowing for immediate termination of AI agent processes.
+- **Why it matters:** This is a direct competitive threat to our blast-radius containment narrative. If CrowdStrike can offer a "kill switch" as a standard part of their agent security suite, customers may perceive our specialized enforcement capabilities as redundant. We must emphasize that a kill switch is reactive, whereas our approach is proactive least-privilege prevention that stops data exfiltration before it starts.
+- **Source:** Business Wire — https://news.google.com/rss/articles/CBMiuwFBVV95cUxOckxiR1dnRFVlMUx3dDI4czNJdnJTdXNwYzZrYlNOT1Z5X0RiX1VDR3RzR0tyQ0JKYWhOMTNUbklYN2ZGSnozdjdXek5RQkpqZkZkaFVKcmRwbWZSLThvdjA4MEgxM1pmN1puQlU3OG5nWUVUaU0zMU5DR1pkTWlORHU0a1IwYmxad1ZnV21sQ3dhMTZLaU1nSlFRUjNacENlQm5rdWFzS3pTNmlMRnBLdzZhR2ZacXM2QWZ3?oc=5
+- **Confidence:** high
+
+### Proofpoint — Analyst Commentary on Varonis Acquisition Strategy
+- **What changed:** Dark Reading published an analysis stating that Proofpoint’s acquisition of Varonis hinges on its ability to "tame AI agents," framing the deal as a strategic move to secure the data layer for AI.
+- **Why it matters:** This external validation reinforces the market narrative that data-centric security (our core) is the critical missing piece in AI security. It supports our internal messaging that the acquisition validates our wedge. However, it also highlights that Proofpoint is positioning the combined entity as the "tamer" of agents, which we must align with internally to ensure our SEs are selling the integrated value, not just legacy Varonis features.
+- **Source:** Dark Reading — https://news.google.com/rss/articles/CBMimgFBVV95cUxQb21iQkdwUDBWZGdSbWJGR0FELURvM0NlX3hxRDNiNEMzRjFIczJoUURRZmRabzZPVzI4X0RVMnkwd0J1Y21FTVJsMTh1NE43aFM0VTB3RDY3eUZ0TW1DNGQ1N0QxVXZkTENHckNBTENybjVUdkxtMDhuTzNvdENjNU1BOVVMbzVCWDVsYnUzTS1Scy0tRDhPNUV3?oc=5
+- **Confidence:** high
+
+### Onyx — Raises $35M to Secure AI Agents
+- **What changed:** Startup Onyx raised $35 million to secure AI agents, describing the current landscape as a "Wild West" era.
+- **Why it matters:** New capital in the AI-agent security space increases the risk of aggressive pricing or feature bundling by startups. While Onyx is a smaller player, their funding allows them to hire aggressively and potentially target mid-market deals where Varonis might be perceived as too enterprise-focused. We need to monitor their product roadmap for any overlap with our agent visibility features.
+- **Source:** Business Insider — https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFJNaWZybU5HdG12WThyekREWVdMcWZrUncwQ3ZmeUJMQThxZ2lHTWVLRU9EQkxDWjdUaW0zVTdwdTNpLU1RczQ1RkNPWEtDU0MwYVVpZ2w2WDNieU9halJfMHB3NUY5QVdZcGNqbGtrLWJQaXZ5Ny1sX3Y4MXBlLUk4R012Q0hEN0lZdklB?oc=5
 - **Confidence:** medium
 
-### CrowdStrike — Clarifies AI protections are not solely dependent on Zscaler deal
-- **What changed:** Superpower Daily reported that CrowdStrike’s AI protections do not all depend on the Zscaler deal or ship together, indicating a modular approach to their AI security offerings.
-- **Why it matters:** This suggests CrowdStrike is building out a comprehensive, multi-layered AI security suite that may be decoupled from specific partnerships. This modularity allows them to target different segments of the AI security market, potentially competing directly with our specialized agent security solutions in specific verticals.
-- **Source:** Superpower Daily — https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmI0bEl5V3I0Z2Y2SEVSLTZZTkg5RlJWeFZZVmhHUnVzTXdqZjNZemZPRWoydmlxbW03MlFjS2o2dm1kQi13TGM4RUFISlg5dThWb0NKNjJsUTBkdWllV2pORk5iRzB1QnFUM3gxLWxtYy1GNW9FSzdoU0RPcDI1WTlHSkQ2ZVo5VmR6SDQ2TFR6bUZMcTlEQklSYmlQNFhNalRVekp4Z0MyWGs0NHFJamZ1YlJBeGpUamNsT0ln?oc=5
-- **Confidence:** medium
+### HiddenLayer — Adds Agent Skills Governance and Runtime Policy Tools
+- **What changed:** HiddenLayer expanded its platform to include "Agent Skills Governance" and "Runtime Policy Tools" for enterprise agents.
+- **Why it matters:** HiddenLayer is moving from model security into agent behavior governance. Their "runtime policy" feature is a direct competitor to our automated least-privilege enforcement. We must differentiate by emphasizing that HiddenLayer’s policies are likely model-centric, whereas ours are data-centric (focusing on what sensitive data the agent can access, not just what actions it can take).
+- **Source:** Unite.AI — https://news.google.com/rss/articles/CBMikAFBVV95cUxQWXV0NU5Lb3V3aXF0bU42Z0lYR3dhQkhGV1ZkTldzQkxMaldZVGtxYTBtXzRfOEQyQS15YXdlaDRBUEVScVRXaVFhUXk3Q3dZek50eTNZcVFpOU43YVhxa0Jhd29QblJHTHRfbXRXVFU1Tlc1RklyRmJSQS1Zdm1WMkJQandGZ0hxOUNwQm5pUEs?oc=5
+- **Confidence:** high
 
-### CrowdStrike — Advocates for unified architecture to secure employee AI use
-- **What changed:** CrowdStrike published a thought leadership piece arguing that securing employees' AI use requires a unified architecture, likely referring to their Falcon platform.
-- **Why it matters:** This is a direct counter-positioning to our specialized approach. CrowdStrike is pushing a "one platform" narrative for AI security, which could make it harder to sell a point solution for agent blast-radius. We need to highlight the limitations of unified platforms in providing deep, data-centric visibility into agent privileges and sensitive data access.
-- **Source:** CrowdStrike — https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG1PRkllM1FtRURDek53cHBFZTBHNUN3V1RzYmEyMzNtc0hkd1pOeWt4QUs3LVZfN1lValJUSFNYeklBQ1RvSUZ1MndZMUdYYmF0THM2TlRQdXhMYjlYTzd0N19IR0JsdWM5TTZaYm5UUW5CSFhWRktJRjlsaW0tSlJOZ3Y4R3dPZlFmb1hUVi15Ul9mS21DcmYwaw?oc=5
-- **Confidence:** medium
+### SentinelOne — Launches Singularity Agentic Detection and Response
+- **What changed:** SentinelOne launched "Singularity Agentic Detection and Response" to stop rogue and malicious AI agents at machine speed.
+- **Why it matters:** SentinelOne is positioning its AI agent security as a detection and response (D&R) capability, similar to CrowdStrike. This reinforces the trend of EDR vendors bundling agent security. Our counter-positioning must remain clear: D&R is too slow for data protection. We prevent the breach; they detect it. This distinction is critical in deals where SentinelOne is the incumbent EDR.
+- **Source:** SentinelOne — https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZlNzOVp3VzloUFM0R2RJMVU4d1VDX2VfNkg1UldMcnh0SldGUnpYUkR4RzMtd3JSdWFfdUE5WXVQODFLdHJqLUhBalZVSS1FU0lwWGlNQlhyMzFCSmI3MXA4a1hscmh0c0JGVUdOUVVCbUxlV1JQXy1OS09RZzN2LUVtWXVFcWdEZW5uMXRyMEtTZm5CekFvQVR0TjBaemZMTkw2V1hrLWpma3R1Y19EXzNwQXVMSk9SN2M3Q3l1OEluOGZENlliYjRwUHhMUmdBNkpiX1JwdXAwN3oxQVdIYkFjcFJkSUta?oc=5
+- **Confidence:** high
 
-### CyberSecurityNews — Ranks Top 10 AI Security Tools in 2026
-- **What changed:** CyberSecurityNews published a ranked list of the top 10 AI security tools, including Zenity.
-- **Why it matters:** Inclusion in such lists can influence buyer perception and shortlists. We need to ensure Varonis is prominently featured and ranked highly in these types of third-party evaluations, emphasizing our unique value proposition in agent blast-radius and data security.
-- **Source:** CyberSecurityNews — https://news.google.com/rss/articles/CBMiY0FVX3lxTE50aUQ2aTJGYmszR1ljWmlsa2hSUzZKd2I0azhtSGwzTUphdjBZNkVTTXlmYXhqQnFlcm5tTndRMkgzMDlpQnpPMkktWnlkS0o5Tl8tMkxqME1DY2d0RHlMaGhtc9IBaEFVX3lxTFBtSTFrNktqZ001czMxazJBTFVwT3V1NWlrTzRxbWZwWm5JN3V5ak9xQTJ5TDVnWFh2Z09DX25HcEUzRDhCZkJ6ZlIwM0FvZGYxTXZ1YlU5UzdLX1JDb3lCWTB1OWFBajN0?oc=5
-- **Confidence:** medium
-
-### CRN — Names CrowdStrike Falcon Guardian among 10 Hottest AI Security Tools
-- **What changed:** CRN included CrowdStrike Falcon Guardian in its list of the 10 hottest AI security tools of 2026.
-- **Why it matters:** This further validates CrowdStrike's push into AI security and their ability to gain market traction. It underscores the need for Varonis to clearly differentiate its agent security capabilities from CrowdStrike's broader platform offerings, focusing on the depth of our data-centric visibility and least-privilege enforcement.
-- **Source:** crn.com — https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTNXcTlSNE5TbUdLbkNkUncwVlJxZnk1X2FyMVJQUGd2Z3AxRDVLazJ1aEVMQTZKVFZjeTc0M1NMdllqN1JkamJJaXNrUHdVWmJsRHhPbDVMazZDNDhMV1RHZ0I4SHVlT0JOb29wT0puVWI2NVlvMHVyOUVRc3VHeUluc2hnNjJ2TVNBZ0FSOA?oc=5
+### Noma Security — AIR Raises $50M for AI Agent Skill Vetting
+- **What changed:** Noma Security’s product AIR raised $50 million to help companies vet the skills and add-ons used by AI agents.
+- **Why it matters:** This funding round validates the "skills governance" sub-segment. While Noma focuses on vetting third-party skills, this overlaps with our visibility into agent capabilities. We should be prepared to discuss how our data-centric visibility complements or supersedes skill vetting by showing *what data* those skills can access, not just *what* the skills are.
+- **Source:** TechCrunch — https://news.google.com/rss/articles/CBMirAFBVV95cUxQWU1UOXVScjJraERsVDlQdmRiQVQ5LXh1eVRDQzNDMVYzWlJuQ1hEZVBDc0FXUnpwczhuQk9rRXZfSWoydjlwRzRzZmVrZnpBcEcyeGprLVkwNW1XT1FrTThaZGtCaGJJWkp1ejZ2ZF94bUZHLUZmbllWOGJXaVVBSTlUUmtqcWZIeDM2eE0wZ3NzOG15Smd1dWhVclJPREJwR0pYQ1FMUlNPbjBz?oc=5
 - **Confidence:** medium
 
 _Generated by the unattended AI-SPM monitor on Riker._
