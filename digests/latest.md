@@ -1,63 +1,16 @@
-# AI-SPM Competitor Digest — 2026-12-17
+# AI-SPM Competitor Digest — 2026-12-18 (LLM pass failed; raw list)
 
-## Top of the day
-Palo Alto Networks is making a coordinated push into agentic-AI security, simultaneously announcing Prisma AIRS availability in Australia and publishing a 7-step AI-governance roadmap that directly addresses the problem of AI agents taking unauthorized actions on sensitive data — the exact territory where our agent blast-radius wedge lives. This signals PANW is building a credible narrative to compete with us on AI-agent governance, not just on the cloud/network side.
+- **CrowdStrike** — CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic - VentureBeat (VentureBeat, 2026-12-17) — https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG9WYTdYY2ptSlphQ2hfYUU3YmRqeWNJNmRjWWtJM2tfazRDSkJGWVJOMndpNDNlQmZHYlgzcmJRbDRqcTVtZGpaRWRiM01TclRVN2dDVVVXdlJHQnBMQWdnWWNoU1RZNmsyeFRjZlo0R1RVajRZSDFQZU10RXJXR3NqNXdWVnFORzZOUlBYb2FjTW95aHdGdHB5dlk1bjFIOWlscUZ1Ri1JOUZwQkpOdWI0M1ZPOUVYcThYbnV2U1pzbFpqajhhRG42QWNJcjZBeERPVGl5QUJhWHJKNmkycQ?oc=5
+- **Noma Security** — Upwind positions itself for the next phase of AI security as the market consolidates - Help Net Security (Help Net Security, 2026-12-18) — https://news.google.com/rss/articles/CBMib0FVX3lxTFByd3Jvbm1YR2lPU2JlUzN1NXVSV1JYS0xwWVR0VjkwMTlQemRhRmxTMHBVQmxRUnNlT2pXM3NtWFRza3NORkVreVBRaGRMQnhMLUdyUVNZUHlhYWo5WW5fbjlvc0F4WS00bWVFX0V1Yw?oc=5
+- **HiddenLayer** — HiddenLayer recognized as a 'Stars' in MarketsandMarkets™ latest 360Quadrant Platform for the Agentic AI Security Market - PR Newswire (PR Newswire, 2026-12-17) — https://news.google.com/rss/articles/CBMigwJBVV95cUxQeWtXcjJHeEMzWHI5RndwR1JYYWRVNERaYzdQSmNqeEZQRVVlYURCdjE1WjNrQ1dxTGhfN1ZQRnhHck9CelRyUFAxS1AzRkxBQk9kcm1Zc0lZdmVYQmlKdEs0ZzcwWF9iN0xXNzZtanpaMGE4eWhBVlRrZkF5bzRxTU5GNHFJNzJiNTRnekNUSzR2VUlKenVxWWhxQnd2ZnhWOHlMQXRyWnNYbjBxNl9Ea29sU2tvRHBfems5a01mSkYyMTVjY0EzOWExVjZOM3o5QkdWODBLaFZHNmZmal9TRFVQQk5BSUU1OS05ZFZQS1Q2LUpkY1lLSXBGU3F4TDQzcC1Z?oc=5
+- **SentinelOne** — Mindware and SentinelOne sign distribution agreement to bring new AI security offerings to the gulf - Zawya (Zawya, 2026-12-16) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUEpXRWxTWmVRT09qYXlMLU03TS1TaURhWnNhd1pVaDZBUFg0djV1cEc0bkRhYk5wdzF5NnJEWjAtWmc4SEoxc1BLbEhDcnlHNXpJLUtOZDZoanplanZqQlVLVVJ4Q2ZSNEtsTWNQX0tRN1FmR3RRS0FPSGp2U3o1M2gtMDViaWo2RHYxYzJaWmFTZjVDQkxQRGRrdWd2VURaWUxGM2Y3RTRISzVMUm5Eam8yTXNkMl9hQUpKUTRfYXkxWjkxU1RFazkwM21FVkx0YnVxWjNPQjJ2ZWNlbkdNNjM5clRScHlPYS1GRFl4V1JndWs?oc=5
+- **CrowdStrike** — AI Is Coming for Cybersecurity. Here's the 1 Stock I'd Buy Right Now Without Hesitation - The Motley Fool (The Motley Fool, 2026-12-08) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQYk1ZeTd6YkE5UzY0RzM3dzJBdzVOUFBhTGZyaFcwbW9iV295ajFCZ2w2YUU4RDJwRFdQSUV4Um9JMElQQWlPUnZEVkc2SGZ1NUNGWnZUd09WNDRtVGg2cmF0cmdBbVJ1eW44a3F0Nlp5M3NHb2dKZlZWS1NKVzgwenNGc1NKUnl0eng5Z2t1U01PNnJJb2d6ckVHaVE5ZFlNU2RqcnNtbFVNRHh4VjJTZ3JlVUE?oc=5
+- **SentinelOne** — Endpoint Protection Platform: 3 AI Agent Defenses [2026] - shattered.io (shattered.io, 2026-11-15) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjlvVlhtUVlVNDFJQ0dpc0h2S1NCWFNITFVTSGs0dHFtRlIycndmYWVKWWpoX2p2U3hyc2R2dXZkTmc4LTRHQ20tUDZXWUFxZzB0VExYRWhKNXRSWVlvYWpfa2J2RmhuSzlUZ1NTNlFac0ZWWlhYemVRU0wzbFVGMnlhLVpIOFdzUVVrWUN6YnNLc2E5dTVJaU9B?oc=5
+- **Onyx** — Onyx Security and Glean Partner to Secure and Govern Enterprise AI at Scale - Business Wire (Business Wire, 2026-11-16) — https://news.google.com/rss/articles/CBMizAFBVV95cUxObTk5VDY0cGo2bkhRODF5Ymp5UVdRZjdlRGIyXy1YQVE1emxKZnNPdi1ubmlBOEdhb3Y0ZGdIdVN5eFY5eWZJY09BVGREYUpvQXlSWXBPc1ZOQXFuUzQ3aFE3bUpwRm5wOHozR3JzSXBNc1VGM3dULThUM1BuY2lfQkplTV9HbFd4RmdKOVFhejFiRENkaE54NWxUV1IzYU15ZE1tcjVRcGxsWDR5Y3J2X2RnU21HVVA0RHdyY011a3ZXZTBSZm1USTNFODA?oc=5
+- **Onyx** — This startup raised $20 million to keep AI agents in line with more AI agents. Read the pitch deck. - Business Insider (Business Insider, 2026-11-10) — https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXQ4bHdVaGxtNThFTEVaNHBBSmtjWV9ZUU5JXzlhU0VkanZDOXpYYUNlTzRpeWh5UnFKTHRmdDdDbEFUSlR6N2FQTmM3YW41QWdZckdOeWE4N3c0Ymp4RWhhYlFLMy0wVDRobUpoZFVRUjRNZEMzR2FkU2R6Vnd5RGFkRmRXRVltaWdUcXZMWl9sREF4V3NJS1dmYjhqWVJ4STY4?oc=5
+- **Wiz** — Wiz AI-SPM now supports OpenAI platform | Wiz Blog - wiz.io (wiz.io, 2024-01-11) — https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZWWxfcm1odXROem9PbEVDLXk3aDlyendybTZDSWIyMnhqc0ZNbUJkUGZfMkJfWUZzZGtIMU12VGVIT2dOMzBzVF9hLWpMNmZTNHNtZzZxYU1rQmpOODVOMEpITV8?oc=5
+- **HiddenLayer** — HiddenLayer Agent Governance Adds Security Controls - remio (remio, 2026-12-04) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNeHYzMGt0Znk3c1ZvUkhxRFNUUy1mWkYzU3pyX0U5eDQ4ODFJVnFuc2JEUjdSejVHS1pFZDBQWFMyeHVaaUhUUi1HSkZmWGpZQWx0WWpVcnZvQ3dQbFRqTGltcC10clFEazJQODV1Y01sRl94RXB1STVYaHFlRDRTNFNPUQ?oc=5
+- **HiddenLayer** — Scaling Enterprise AI with AMD Compute and HiddenLayer Security - AMD (AMD, 2026-11-16) — https://news.google.com/rss/articles/CBMimAFBVV95cUxNOE5YV3BtTjh4M2V3N1hDR0c3a2ExazZrNFR2bDExUDU3Vm4wTE9Ndjl3bkl6WWUyMTA0eXI1WVY5alRFcEN1RDY4SC1yTmdma1R3Y1BaNFVvTlRuRXc3c19Gb0JMMkVYeDN1Q1VYamVMSnFLX1ByQWZmVlJaSGVQZlBubGdaX1VJWVJaVnh0blhSbHR3ZGp1cA?oc=5
+- **HiddenLayer** — HiddenLayer Unveils Agent Harness Security to Protect AI-Powered Software Development at Runtime - PR Newswire (PR Newswire, 2026-08-03) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdWJDTmwxZXJ0dXRDYTA4TzdlY1c1TFdzQUZxcHE3VkprQ0dGeE5hdWdkMWVBaGFUSmtLT0JNckE5QTFkVW40ejVuY2RRdHJVb01jQTgyQXNCRU9QNlk2Rk54MVNjQWM2WkY2VUJkdmxzemZwZUhHaVUwenhCUTBpaVNKNDNUOHp0eFJfcEM1SVB5YlVmUVI2VFVHWFNLa2RjakZ1OFFvdmkwX0lycm5zNTlvTUQ0UldvNml3UnAzcms4b0NsY1hUbklVVEUzMXotVWVjN0N6X3EwcEN4Q3JZOFNiUm1Wbjg?oc=5
 
----
-
-## Events
-
-### Palo Alto Networks — Prisma AIRS lands in Australia; agentic-AI security goes international
-- **What changed:** PANW announced Prisma AIRS is now available in Australia, positioning it as AI security purpose-built for the "agentic enterprise," explicitly calling out that autonomous agents introduce an attack surface traditional tools can't handle.
-- **Why it matters:** This is the first concrete geographic expansion signal for Prisma AIRS, and the messaging directly overlaps with our agent blast-radius pitch — visibility into what AI agents can access and enforcement of least privilege. If PANW is pushing this APAC motion, our SEs need to be ready to differentiate on data-layer visibility vs. PANW's likely model/network-centric approach.
-- **Source:** Palo Alto Networks Blog — https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/
-- **Confidence:** high
-
-### Palo Alto Networks — Publishes AI-governance roadmap targeting unauthorized agent actions on sensitive data
-- **What changed:** PANW published a 7-step roadmap for making AI governance "enforceable" in the agentic era, specifically addressing the problem of AI agents sharing sensitive data or making financial commitments without approval.
-- **Why it matters:** This is a thought-leadership play aimed squarely at the governance gap we occupy. The language around "policies aren't enough — you need enforcement" mirrors our own pitch that data-access controls must be automated, not just policy-driven. Expect PANW AEs to reference this in deals where we're competing on AI-agent governance.
-- **Source:** Palo Alto Networks Blog — https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/
-- **Confidence:** high
-
-### SentinelOne — CMU CyLab partnership signals investment in autonomous cyber-defense research
-- **What changed:** SentinelOne announced a partnership with Carnegie Mellon University's Cyber Lab Cyber Autonomy Initiative to advance autonomous cyber defense through realistic testing and human-AI collaboration.
-- **Why it matters:** SentinelOne is staking a claim on AI-driven autonomous defense, which could eventually bleed into AI-agent security positioning. While this is research-stage today, it builds the brand narrative that SentinelOne is an AI-native security company — a credibility asset when they push into AI-SPM or agent-security deals against us.
-- **Source:** SentinelOne Blog — https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/
-- **Confidence:** high
-
-### SentinelOne — ARTEX enterprise testing reveals raw AI models outperform orchestrated frameworks
-- **What changed:** SentinelOne published findings from a 168-run test of its ARTEX (autonomous AI threat execution) framework in enterprise environments, concluding that raw AI model capability — not elaborate orchestration — is the primary risk vector.
-- **Why it matters:** This is useful competitive intel for our SEs: it validates the argument that the risk isn't just about what AI agents are *told* to do but about the underlying model's capability to access and exfiltrate sensitive data. We can use this framing to reinforce why data-layer blast-radius controls matter regardless of how sophisticated the agent orchestration is.
-- **Source:** SentinelOne Blog — https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/
-- **Confidence:** high
-
-### Onyx Security — Brings AI agent governance to Glean's enterprise AI platform
-- **What changed:** Onyx Security announced an integration bringing AI agent governance capabilities to Glean's enterprise AI search and knowledge platform, per a SiliconANGLE exclusive.
-- **Why it matters:** This is a notable point-product move: a startup embedding agent governance directly into an enterprise AI platform rather than selling it as a standalone security tool. It narrows the surface where customers might buy agent-governance controls and could set a precedent for other enterprise-AI vendors (Microsoft, Glean, ServiceNow) to build or buy governance natively — compressing our standalone positioning over time.
-- **Source:** SiliconANGLE — https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHVzemZqeXB0X09ESWFfa0VDbkRuSkxvVUl6WEdjemJ4YnBWNFk4MVg5TmRlRTZzTl9zbDFBdFEyeWdwTnI1MkM0cXdReTZQRm1KN21WMWhOaTZjMkZDcWF1cWROTzh4eWhtRmhiZlIxUVpDYlY2b0MtT3RsYjFhZ3B6NDVvVXl4OHluU0gzNVNEZ3RzSWZXTFQyTjc3ZWRMQmFiMWs1NDUyVTM4NVFJaG1mMkZvTzBsNDEtUg?oc=5
-- **Confidence:** medium (single source; integration scope and availability unclear)
-
-### Wiz — Third-party roundup details Wiz's 2026 AI security portfolio (AI-SPM, AIDR, Defend, pricing)
-- **What changed:** OrcaRouter published a detailed overview of Wiz's AI security offerings for 2026, covering AI-SPM, AI Detection & Response (AIDR), Defend, and pricing structure.
-- **Why it matters:** Wiz is clearly assembling a full AI-security stack that includes AI-SPM — the closest direct overlap with our agent blast-radius and data-posture positioning. The pricing details in this roundup are worth reviewing for deal teams facing Wiz in competitive evaluations, especially where Wiz is bundling AI-SPM with their broader cloud-security platform.
-- **Source:** OrcaRouter — https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lWV9xaXIxLWs2UXF5RE9pWkV4MF9PZzF1S3V6WHJyUVlBemoxN1dHYlNOQmFHVGtfYjhrWGpoUjlKb3phZmw4UUlWLVpEdklBNUM4djR2Wm1OZw?oc=5
-- **Confidence:** medium (third-party roundup, not a Wiz product announcement)
-
----
-
-## Skipped articles (not material today)
-
-| # | Vendor | Reason |
-|---|--------|--------|
-| 1 | CrowdStrike | Analyst speculation on growth case; no product or strategic change |
-| 2 | Palo Alto Networks | PQC / post-quantum cryptography blog; not AI-SPM relevant |
-| 7, 9 | Trend Micro | Third-party product/pricing roundup; no new announcement |
-| 12 | SentinelOne | ARTEX threat-landscape blog from Nov 23; stale for today's digest |
-| 14 | Wiz | "Will AI Replace Cybersecurity?" from March 2026; opinion piece, not material |
-| 15 | Lakera | Open-source benchmark from Nov 2025; stale |
-| 16 | Lakera | Check Point acquisition from Sep 2025; stale |
-| 17 | Protect AI | Series B funding from Aug 2024; stale |
-
----
-
-*Generated by the unattended AI-SPM monitor on Riker.*
+_Generated by the unattended AI-SPM monitor on Riker._
