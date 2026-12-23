@@ -1,9 +1,35 @@
-# AI-SPM Competitor Digest — 2026-12-22 (LLM pass failed; raw list)
+# AI-SPM Competitor Digest — 2026-12-23
 
-- **CrowdStrike** — AI Agent Security Platforms Compared: Defender, Falcon Guardian, Prompt Security, Prisma AIRS and Wiz - Windows Forum (Windows Forum, 2026-12-21) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTRzMjNCSXZZT2JGNlhoRnU2ajRqZmk0VjRrUDVPcmhQVE02S2xZeDQ2WHNVUnY1QVR2WHBQVnRUM0FyZVYtNXlseVByei1tckFmR2ZlSXpmRkZxTHdJRnhZNHNrd20yN1I3MHRDZGNUenFibGpsMEttbUpoTTBhem5VMUhURGlSQm9pRE5lclFHUm1UcF9BY3J1SS1vekFIU0JYbUlDclBtbXVHbEszNThpbHlyT0pMeWJJeHZkZGh0UXJoSnRLRmFsRm4wdHlN?oc=5
-- **CrowdStrike** — Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare? - TradingView (TradingView, 2026-12-21) — https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelZEd2tieFdxX3RKbjhRNlB2dzFGSjV0SXRkblFTMmFId0oxTzRZS1lVQTNwOXJpb0txUWlLNVhCTzlqRTVIbWl5SlkwQUNkV3hBLTJqb0tuM3JlUnM5Q0FsNGR4eEJyWktNblFkU2JIZG5LNjJQRkdSQ01ORnM2NDZSU0tfZkVaeEUzWlFwVVYtTl81OTlPa0NoS2hWTXJ2UUVlT1pwbVdKaVVRcWNURlpnbENaU2xnMTB3aUNFdlI0VFZQaXFCOFZRQmp4RF9XYlE?oc=5
-- **SentinelOne** — Weekly Recap: SentinelOne Q3 revenue rises 22% and launches AI-agent security beta - TradingView (TradingView, 2026-12-21) — https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSzVrWlBXcE90MWZoV2FhLTZidUVzSFYzaUx2N3h0Yl96WGZVOHpaS1ZtaHVOdkIyNV9haXFjOVJZM3JCZlJyRkJsUXpsaTJxcEx5c1VQYTdMVE1STnZwLUlyV3cwODh6Z2xxVldPY0t6dmlxM21NN0pBaVV4bFE1YnlkYWpieEZMQXNON2toTXRLVElhN0xQM2Noakk5a0h3ZFVwOFNoNjZpMG1wcTd5YW5RYW5qdGFpUEk4RzZEUkNnNklKTkNtU2VnVm9FWGVpdmhnYU0tYVVlZw?oc=5
-- **Noma Security** — AI Agent Security: Enforce MFA, Least Privilege and Access Reviews - Windows Forum (Windows Forum, 2026-10-04) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1A2VlRNQVBucmZjSm1nLW03MEVrbkpObmhlUmRHYm52cTdIUVdfblhfeDdLRlBsRl92am0wY3lpemZ1Wno0WlFNdmhlRk83Z1BpcEkzcXhHdW1SWEhLZHBjM0RsaWoxTHp2NWlyaFBtbmpObWJ5ZDNOR19NSHpiNWZwRDZEc3BHTEU3R19ENTFFejJNQTExbGEwSkRYYjZycXBvQw?oc=5
-- **HiddenLayer** — Securing the Agentic AI Era: HiddenLayer's Approach to AI Security - MarketsandMarkets (MarketsandMarkets, 2026-12-10) — https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlRSNjB5WVk5VXVMMkhfci1zWGJqcTBmdElib255R05EMnpBTHFBbmx4WDZiTkJSUENTeU5aV2t0MHlwcURFd0RrTkJtc2twWDF0VnNadDJXNVYzbFo5WDhfNnlOajN2STVaR0E3MVpONTNtd1ZMeHpuemUwTnBzS2sxS3huaDJxSzhMMWV2TXd4a2l3aHU2NWJEdVd1QVJo?oc=5
+## Top of the day
+Palo Alto Networks is aggressively embedding Prisma AIRS into enterprise AI-security services through an expanded Cognizant partnership, building a systems-integrator channel that could reach our accounts before our SEs do. Onyx's marketplace availability for AI agent security is a smaller but notable signal that point solutions are lowering procurement friction to compete on our turf.
+
+## Events
+
+### Palo Alto Networks — Cognizant partnership expands Prisma AIRS into enterprise AI-security services
+- **What changed:** Palo Alto Networks and Cognizant announced an expanded collaboration to bring Prisma AIRS into Cognizant's AI security services practice, positioning Prisma AIRS as a managed, lifecycle-wide AI-security offering delivered through one of the largest global SIs.
+- **Why it matters:** Cognizant's reach into large enterprises means Prisma AIRS will be embedded in AI-security engagements at accounts where we are trying to lead with agent blast-radius and sensitive-data-access visibility. A services-led motion can bundle PANW's AI-SPM into broader transformation deals, making it harder for us to win standalone AI-security evaluations. We need to sharpen our counter-narrative: Prisma AIRS secures the AI pipeline, but it does not give us the data-layer visibility into what agents can actually access and exfiltrate across file shares, SaaS, and data platforms.
+- **Source:** The Fast Mode / BigGo Finance / Yahoo Finance / Simply Wall St — multiple outlets covering the same announcement
+- **Confidence:** high
+
+### Onyx — AI agent security made available through major cloud marketplaces
+- **What changed:** Onyx announced that its AI agent security product is now purchasable through the major cloud marketplaces (AWS, Azure, GCP), reducing procurement friction for buyers looking to deploy agent-security controls.
+- **Why it matters:** Marketplace availability is a distribution unlock that lets a smaller competitor bypass long enterprise sales cycles. For our deals, this means a buyer who is already in a cloud marketplace spend-commitment conversation could add Onyx's agent-security layer without a competitive evaluation — potentially locking in a "good enough" point solution before we can demonstrate the full blast-radius and least-privilege story. We should watch for Onyx to appear as a co-sell or bundled option in cloud-commitment deals.
+- **Source:** Yahoo Finance / The Joplin Globe —
+- **Confidence:** medium
+
+### CrowdStrike — Weekly recap notes 28% revenue growth and Zscaler deal under investigation
+- **What changed:** A weekly recap highlights CrowdStrike's 28% revenue increase and notes that its acquisition of Zscaler is facing a regulatory investigation.
+- **Why it matters:** CrowdStrike's continued revenue momentum and its pursuit of Zscaler signal that the platform-consolidation race is accelerating. If CrowdStrike closes Zscaler, it gains zero-trust network controls that could be paired with its AI-security offerings, creating another full-stack competitor that bundles data, identity, and network security — squeezing standalone AI-SPM players. For us, this reinforces the urgency of the Proofpoint acquisition closing cleanly so we are not left competing against two mega-platforms (PANW, CrowdStrike) while in limbo.
+- **Source:** TradingView —
+- **Confidence:** medium
+
+---
+
+**Articles reviewed but not included:**
+
+- *Cyera blog on managed identity vs. service principal in Azure* — educational content, no strategic signal.
+- *Proofpoint Collaboration Security Q3 2026 update* — product marketing for our acquirer; no new competitive intelligence relevant to AI-SPM positioning.
+- *Orca Security / DOJ antitrust review of Google-Wiz deal* — article dates to July 2025; not a current development.
+- *Lakera $20M funding (Fortune)* — article dates to July 2024; stale news, not a current event.
 
 _Generated by the unattended AI-SPM monitor on Riker._
